@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "grazexsmp.aternos.me",
-    "port": 44210,
+    "ip": "Flash95xsmp.aternos.me:18998",
+    "port": 18998,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Anyone building something cool?",
-        "Good luck with your builds"
+        "ajay bkl hai",
+        "ajay ko Roj Raj Ghop Ghop karta hai",
+        "gand day happy day"
       ]
     },
     "chat-log": true,
